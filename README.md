@@ -122,6 +122,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](problems/linked_list/0206-reverse-linked-list) |
 ## Greedy
 |  |
@@ -132,6 +133,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | ------- |
 | [0009-palindrome-number](problems/arrays/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0050-powx-n) |
 | [0066-plus-one](problems/arrays/0066-plus-one) |
 | [0070-climbing-stairs](problems/math/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0168-excel-sheet-column-title) |
