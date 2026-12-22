@@ -57,6 +57,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | [0066-plus-one](problems/arrays/0066-plus-one) |
 | [0136-single-number](problems/bit_manipulation/0136-single-number) |
 | [0169-majority-element](problems/arrays/0169-majority-element) |
+| [0189-rotate-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0189-rotate-array) |
 | [0414-third-maximum-number](problems/arrays/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0456-132-pattern](problems/stack/0456-132-pattern) |
@@ -119,6 +120,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | [0015-3sum](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](problems/linked_list/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](problems/arrays/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0189-rotate-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0189-rotate-array) |
 ## Recursion
 |  |
 | ------- |
@@ -137,6 +139,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | [0066-plus-one](problems/arrays/0066-plus-one) |
 | [0070-climbing-stairs](problems/math/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0168-excel-sheet-column-title) |
+| [0189-rotate-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1352-product-of-the-last-k-numbers) |
 ## Binary Search
 |  |
