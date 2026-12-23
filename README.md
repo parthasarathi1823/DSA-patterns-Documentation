@@ -71,6 +71,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 |  |
 | ------- |
 | [0001-two-sum](problems/arrays/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](problems/arrays/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](problems/stack/0496-next-greater-element-i) |
@@ -100,6 +101,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](problems/stack/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](problems/arrays/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0043-multiply-strings) |
@@ -213,6 +215,10 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1352-product-of-the-last-k-numbers) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
 
 <!-- DSA-GRINDHUB:START -->
