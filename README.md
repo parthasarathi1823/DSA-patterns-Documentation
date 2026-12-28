@@ -128,6 +128,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | ------- |
 | [0050-powx-n](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](problems/linked_list/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0231-power-of-two) |
 ## Greedy
 |  |
 | ------- |
@@ -142,6 +143,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | [0070-climbing-stairs](problems/math/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0231-power-of-two) |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1352-product-of-the-last-k-numbers) |
 ## Binary Search
 |  |
@@ -202,6 +204,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 |  |
 | ------- |
 | [0136-single-number](problems/bit_manipulation/0136-single-number) |
+| [0231-power-of-two](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0231-power-of-two) |
 ## Counting Sort
 |  |
 | ------- |
