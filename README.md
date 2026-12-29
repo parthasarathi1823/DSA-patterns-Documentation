@@ -145,6 +145,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | [0189-rotate-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0231-power-of-two) |
 | [1352-product-of-the-last-k-numbers](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1352-product-of-the-last-k-numbers) |
+| [1486-xor-operation-in-an-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1486-xor-operation-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -205,6 +206,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | ------- |
 | [0136-single-number](problems/bit_manipulation/0136-single-number) |
 | [0231-power-of-two](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0231-power-of-two) |
+| [1486-xor-operation-in-an-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1486-xor-operation-in-an-array) |
 ## Counting Sort
 |  |
 | ------- |
