@@ -76,6 +76,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](problems/stack/0496-next-greater-element-i) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](problems/arrays/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -109,6 +110,7 @@ problems/     → What did I solve? (one folder per LeetCode problem)
 | [0168-excel-sheet-column-title](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/0168-excel-sheet-column-title) |
 | [0402-remove-k-digits](problems/stack/0402-remove-k-digits) |
 | [1544-make-the-string-great](problems/stack/1544-make-the-string-great) |
+| [1796-second-largest-digit-in-a-string](https://github.com/parthasarathi1823/DSA-patterns-Documentation/tree/master/1796-second-largest-digit-in-a-string) |
 | [3174-clear-digits](problems/stack/3174-clear-digits) |
 ## Linked List
 |  |
